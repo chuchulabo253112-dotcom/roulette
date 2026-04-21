@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ちわちわルーレット</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>ちわちわルーレット</h1>
+      <p>返済期間は各自でお決めいただきますようお願いいたします</p>
+      <p>PS5売却がかかっているのでよろしくお願いいたします</p>
+      <section class="main-content" aria-label="ルーレットと項目一覧">
+        <div class="roulette-wrap" aria-label="ルーレット">
+          <div class="pointer" aria-hidden="true"></div>
+          <div class="wheel" id="wheel">
+            <span class="label label-a">A</span>
+            <span class="label label-b">B</span>
+            <span class="label label-c">C</span>
+            <span class="label label-d">D</span>
+          </div>
+        </div>
+        <aside class="item-list" aria-label="項目一覧">
+          <h2>項目一覧</h2>
+          <ul>
+            <li><span class="item-key item-a">A</span><span>そのまま返金</span></li>
+            <li><span class="item-key item-b">B</span><span>返金+飲み物まとめ買い（酒×）</span></li>
+            <li><span class="item-key item-c">C</span><span>返金+ゲーム周辺機器</span></li>
+            <li><span class="item-key item-d">D</span><span>返金+絶対要らないもの</span></li>
+          </ul>
+        </aside>
+      </section>
+      <div class="controls">
+        <button id="toggleButton" type="button">スタート</button>
+        <button id="shareButton" type="button" class="secondary">リンクをコピー</button>
+      </div>
+      <p id="result" aria-live="polite">ボタンを押して開始</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
